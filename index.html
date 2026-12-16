@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elorya | Mentoria e carreira no mercado farmacêutico, por Stephanie Attamah</title>
+<link rel="icon" type="image/svg+xml" href="logo/favicon.svg">
+<meta name="description" content="Mentoria individual para estudantes e profissionais de Farmácia que querem ingressar ou crescer no mercado farmacêutico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --choc:#3a2216; --cacau:#5b3a29; --caramelo:#a8672a; --caramelo-esc:#7d4a1b;
+  --areia:#e4cfb2; --creme:#f1e4cd; --off:#faf3e8; --texto:#33201a;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:var(--sans);color:var(--texto);background:var(--off);line-height:1.65;font-size:1.0625rem}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .6em;color:var(--choc)}
+h1{font-size:clamp(2.2rem,7vw,4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);letter-spacing:-.01em}
+h3{font-size:1.4rem}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+:focus-visible{outline:3px solid var(--caramelo);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--choc);color:#fff;padding:.5rem 1rem;z-index:99}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(250,243,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--areia)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-family:var(--serif);font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--choc)}
+.logo small{display:block;font-family:var(--sans);font-weight:500;font-size:.72rem;color:var(--caramelo-esc);line-height:1;margin-top:2px}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--caramelo-esc)}
+.burger{display:none;background:none;border:1px solid var(--cacau);border-radius:8px;padding:.45rem .8rem;font:inherit;font-weight:600;color:var(--choc);cursor:pointer}
+@media(max-width:860px){
+  .burger{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:62px;flex-direction:column;gap:0;background:var(--off);border-bottom:1px solid var(--areia);padding:.5rem 1.25rem 1rem}
+  nav ul.open{display:flex}
+  nav li a{display:block;padding:.85rem 0;border-bottom:1px solid var(--creme);font-size:1.05rem}
+}
+
+/* buttons */
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--choc);background:var(--choc);color:var(--off);cursor:pointer;font:inherit;font-weight:600;min-height:48px}
+.btn:hover{background:var(--cacau)}
+.btn.sec{background:transparent;color:var(--choc)}
+.btn.sec:hover{background:var(--creme)}
+.btn.car{background:var(--caramelo-esc);border-color:var(--caramelo-esc)}
+.btn.car:hover{background:var(--caramelo);border-color:var(--caramelo)}
+.row{display:flex;flex-wrap:wrap;gap:.8rem}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--creme),var(--off));padding-top:clamp(2rem,6vw,4rem)}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:861px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+.hero p.sub{font-size:1.2rem;color:var(--cacau);margin-bottom:1.8rem}
+.moldura{position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:linear-gradient(160deg,var(--cacau),var(--choc));box-shadow:14px 14px 0 var(--areia);display:grid;place-items:center}
+.moldura img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.moldura .mono{font-family:var(--serif);font-size:4rem;color:var(--areia);opacity:.7}
+.hero .moldura{max-width:420px;margin-inline:auto;width:100%;animation:entra 1s ease both}
+@keyframes entra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero .moldura{animation:none}html{scroll-behavior:auto}}
+
+/* sobre */
+.sobre .wrap{display:grid;gap:2.5rem}
+@media(min-width:861px){.sobre .wrap{grid-template-columns:.8fr 1.2fr;align-items:start}}
+.sobre .moldura{border-radius:24px;aspect-ratio:3/4;box-shadow:-12px 12px 0 var(--areia)}
+.dest{list-style:none;padding:0;margin:1.2rem 0;display:grid;gap:.5rem}
+.dest li{padding-left:1.2rem;border-left:3px solid var(--caramelo)}
+.ident{background:var(--creme);padding:1.2rem 1.4rem;border-radius:12px;border-left:4px solid var(--caramelo-esc);font-family:var(--serif);font-size:1.15rem;color:var(--choc)}
+
+/* trajetoria */
+.traj{background:var(--choc);color:var(--creme)}
+.traj h2{color:var(--off)}
+.linha{list-style:none;margin:2.5rem 0 1.5rem;padding:0 0 0 1.6rem;border-left:2px solid var(--caramelo)}
+.exp{position:relative;padding:0 0 2.2rem 1.2rem}
+.exp::before{content:"";position:absolute;left:-2.1rem;top:.55rem;width:14px;height:14px;border-radius:50%;background:var(--choc);border:3px solid var(--caramelo)}
+.exp.atual::before{background:var(--caramelo)}
+.exp h3{color:var(--off);margin-bottom:.15em}
+.exp .meta{color:var(--areia);font-size:.95rem;margin:0 0 .5rem}
+.exp.atual{background:var(--cacau);padding:1.3rem 1.3rem 1.3rem 1.5rem;border-radius:14px;margin-bottom:.8rem}
+.exp.atual .meta b{color:var(--off)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.tags span{font-size:.85rem;border:1px solid var(--caramelo);padding:.15rem .7rem;border-radius:999px;color:var(--areia)}
+.nota{font-size:.92rem;color:var(--areia);opacity:.9}
+
+/* mentorias */
+.cards{display:grid;gap:1.5rem;margin:2.2rem 0}
+@media(min-width:861px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#fff9ef;border:1px solid var(--areia);border-radius:20px;padding:2rem 1.7rem;display:flex;flex-direction:column}
+.card.destaque{background:var(--cacau);color:var(--creme);border-color:var(--cacau)}
+.card.destaque h3,.card.destaque .preco{color:var(--off)}
+.card .sub{color:var(--caramelo-esc);font-weight:600;margin-bottom:1rem}
+.card.destaque .sub{color:var(--areia)}
+.preco{font-family:var(--serif);font-size:3rem;font-weight:600;color:var(--choc);line-height:1}
+.card .det{margin:.3rem 0 1.2rem;font-size:.95rem}
+.card h4{margin:1.1rem 0 .4rem;font-size:1rem}
+.card ul{margin:0 0 .5rem;padding-left:1.1rem}
+.card li{margin-bottom:.2rem}
+.card .acoes{margin-top:auto;padding-top:1.4rem}
+.card.destaque .btn{background:var(--off);color:var(--choc);border-color:var(--off)}
+.card.destaque .btn.sec{background:transparent;color:var(--off);border-color:var(--areia)}
+.avisos{background:var(--creme);border-radius:14px;padding:1.2rem 1.4rem;font-size:.97rem}
+.avisos p{margin:0 0 .5rem;max-width:none}
+.avisos p:last-child{margin:0}
+.encontros{display:grid;gap:1rem;margin:1.5rem 0 2rem;padding:0;list-style:none;counter-reset:e}
+@media(min-width:700px){.encontros{grid-template-columns:repeat(3,1fr)}}
+.encontros li{counter-increment:e;border-top:3px solid var(--caramelo);padding-top:.7rem;font-weight:500}
+.encontros li::before{content:"Encontro " counter(e);display:block;font-size:.85rem;color:var(--caramelo-esc);font-weight:600}
+
+/* como funciona */
+.como{background:var(--creme)}
+.passos{list-style:none;margin:2rem 0;padding:0;display:grid;gap:1rem;counter-reset:p}
+@media(min-width:861px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passos li{counter-increment:p;background:var(--off);border-radius:14px;padding:1.2rem 1.3rem}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--caramelo-esc);color:#fff;font-weight:600;margin-bottom:.6rem}
+.limite{font-family:var(--serif);font-size:1.3rem;color:var(--choc)}
+
+/* depoimentos */
+.dep{display:grid;gap:1.2rem;margin-top:2rem}
+@media(min-width:861px){.dep{grid-template-columns:repeat(3,1fr)}}
+.dep blockquote{margin:0;background:#fff9ef;border:1px solid var(--areia);border-radius:16px;padding:1.5rem}
+.dep blockquote p{font-family:var(--serif);font-size:1.1rem}
+.dep footer{font-size:.92rem;color:var(--cacau)}
+.vazio{border:2px dashed var(--areia);border-radius:16px;padding:2rem;color:var(--cacau);margin-top:2rem}
+
+/* form */
+.lista{background:var(--creme)}
+form{display:grid;gap:1.1rem;margin-top:2rem;max-width:720px}
+.g2{display:grid;gap:1.1rem}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;padding:.8rem .9rem;border:1.5px solid var(--cacau);border-radius:10px;background:var(--off);color:var(--texto);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.check{display:flex;gap:.7rem;align-items:flex-start;font-weight:400}
+.check input{width:24px;height:24px;min-height:0;margin-top:.15rem;flex:none}
+details{background:var(--off);border-radius:10px;padding:.8rem 1rem;font-size:.92rem}
+summary{cursor:pointer;font-weight:600}
+.hp{position:absolute;left:-9999px}
+#msg{margin:0;padding:1rem 1.2rem;border-radius:12px;display:none;font-weight:500;max-width:none}
+#msg.ok{display:block;background:#e3efd9;color:#27411a}
+#msg.erro{display:block;background:#f6dcd4;color:#6b2210}
+
+/* contato / rodape */
+.contato .row{margin-top:1.5rem}
+footer.rod{background:var(--choc);color:var(--areia);padding:2.2rem 0;font-size:.9rem}
+footer.rod p{max-width:none;margin:0 0 .5rem}
+
+/* ===== v2: mais identidade ===== */
+.hero{background:var(--choc);color:var(--creme);padding:0;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 35%,rgba(168,103,42,.38),transparent 45%),radial-gradient(circle at 5% 100%,rgba(228,207,178,.10),transparent 40%)}
+.hero .wrap{position:relative;align-items:end;padding-top:clamp(2.5rem,7vw,5rem);gap:2rem}
+.hero .wrap>div:first-child{padding-bottom:clamp(2rem,6vw,5rem)}
+.hero h1{color:var(--off);font-size:clamp(2.3rem,7.5vw,4.4rem)}
+.hero p.sub{color:var(--areia)}
+.hero .btn{background:var(--caramelo);border-color:var(--caramelo);color:var(--choc)}
+.hero .btn:hover{background:var(--areia);border-color:var(--areia)}
+.hero .btn.sec{background:transparent;color:var(--off);border-color:var(--areia)}
+.hero .btn.sec:hover{background:rgba(228,207,178,.15)}
+.fw{position:relative;width:100%;max-width:420px;margin-inline:auto}
+.fw::before{content:"";position:absolute;inset:7% -9% 0 11%;border:2px solid var(--caramelo);border-radius:999px 999px 0 0}
+.fw .moldura{position:relative;max-width:none;width:100%;box-shadow:none;aspect-ratio:4/5}
+.hero .fw::before{border-bottom:0}
+.hero .fw .moldura{border-radius:999px 999px 0 0;animation:none}
+.hero-f img{object-position:5% 0}
+.sobre-f img{object-position:50% 10%}
+.sobre-f .moldura{border-radius:999px 999px 24px 24px;aspect-ratio:4/5}
+.sobre-f::before{border-radius:999px 999px 24px 24px;inset:6% -9% -4% 11%}
+.sobre-f::after{content:"";position:absolute;width:26%;aspect-ratio:1;border-radius:50%;background:var(--caramelo);left:-7%;bottom:12%;z-index:2}
+.faixa{background:var(--caramelo);padding:clamp(1.8rem,5vw,3rem) 1.25rem;text-align:center}
+.faixa p{margin:0 auto;max-width:26ch;font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,5.5vw,2.8rem);line-height:1.2;color:var(--choc)}
+.sobre{background-color:var(--off);background-image:radial-gradient(rgba(168,103,42,.22) 1.4px,transparent 1.6px);background-size:24px 24px}
+.sobre .wrap{align-items:center}
+.ident{font-size:1.3rem;border-radius:0 40px 40px 0;background:var(--choc);color:var(--creme);border-left:6px solid var(--caramelo)}
+.traj{position:relative;overflow:hidden}
+.traj::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;border:2px solid var(--caramelo);opacity:.5}
+.traj .wrap{position:relative;z-index:1}
+.traj .intro{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--areia);margin-top:-.3rem}
+.exp h3{font-size:clamp(1.9rem,6vw,2.8rem)}
+.exp .meta{font-size:1rem}
+.ctit{color:var(--off);margin-top:1rem}
+.tags span{background:var(--caramelo);border-color:var(--caramelo);color:var(--choc);font-weight:600;font-size:.95rem;padding:.35rem 1rem}
+.card{border-radius:150px 150px 22px 22px;padding:4rem 2.2rem 2rem}
+@media(max-width:520px){.card{border-radius:110px 110px 22px 22px;padding:3.4rem 1.6rem 1.8rem}}
+.card:not(.destaque){background:var(--creme);border-color:var(--caramelo)}
+.passos li{border-radius:60px 14px 14px 14px}
+.lista{background-image:radial-gradient(rgba(168,103,42,.18) 1.4px,transparent 1.6px);background-size:24px 24px}
+.sobre{overflow:hidden}
+@media(max-width:860px){.fw{width:86%}.sobre-f::after{left:-10%}}
+
+/* depoimentos */
+.dep-intro{color:var(--cacau)}
+.dep blockquote{position:relative;padding-top:3.2rem;border-radius:120px 120px 18px 18px;background:var(--creme);border-color:var(--caramelo)}
+.dep blockquote::before{content:"“";position:absolute;top:.2rem;left:50%;transform:translateX(-50%);font-family:var(--serif);font-size:4.5rem;line-height:1;color:var(--caramelo)}
+.dep blockquote p{font-size:1.1rem}
+.dep .contrib{font-family:var(--sans);font-size:.95rem;color:var(--cacau)}
+.dep blockquote.esp{background:transparent;border:2px dashed var(--caramelo);text-align:center}
+.dep blockquote.esp p{color:var(--cacau);opacity:.75;font-style:italic}
+.dep blockquote.esp::before{opacity:.5}
+.dep blockquote.esp footer{opacity:.75}
+
+.logo{font-size:1.55rem;letter-spacing:.01em}
+.logo small{font-size:.7rem}
+.check.alerta{outline:2px solid #a3361b;outline-offset:6px;border-radius:8px}
+#msg.erro{font-weight:600;border-left:5px solid #a3361b}
+.dep blockquote{display:flex;flex-direction:column;align-items:center;text-align:center;padding:2.4rem 1.5rem 1.6rem}
+.dep blockquote::before{position:static;transform:none;height:2.6rem;font-size:4rem;margin-top:.4rem}
+.av{position:relative;width:96px;height:96px;border-radius:50%;overflow:hidden;background:var(--cacau);border:3px solid var(--caramelo);display:grid;place-items:center;flex:none}
+.av span{font-family:var(--serif);font-size:2rem;color:var(--areia)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.av.vazio-av{background:transparent;border:2px dashed var(--caramelo)}
+.av.vazio-av span{font-family:var(--sans);font-size:.85rem;color:var(--cacau);opacity:.7}
+.dep .av{order:-2}.dep blockquote::before{order:-1}
+
+/* símbolos da marca: cápsula (logo), sol nascente (faixa), mulher (depoimentos) */
+.logo{display:flex;align-items:center;gap:.65rem}
+.logo-i{height:54px;width:auto;flex:none;display:block}
+.faixa .sol{display:block;width:clamp(120px,30vw,190px);height:auto;margin:0 auto 1rem}
+.dep .mul{display:block;width:84px;height:auto;order:-2}
+.dep blockquote.esp .mul{opacity:.95}
+footer.rod .rod-i{display:block;height:54px;width:auto;margin:0;flex:none}
+.rod-marca{display:flex;align-items:center;gap:.9rem;padding-bottom:1.2rem;margin-bottom:1.2rem;border-bottom:1px solid rgba(228,207,178,.25)}
+.rod-marca strong{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600;line-height:1.1;color:var(--off)}
+.rod-marca span{display:block;font-size:.85rem;color:var(--areia);margin-top:.15rem}
+.rod-leg p:last-child{margin-bottom:0}
+.cont-g{display:grid;gap:1.5rem;align-items:center}
+.cont-mul{display:block;width:140px;height:auto;margin:0 auto;order:-1;filter:drop-shadow(0 8px 14px rgba(58,34,22,.22))}
+@media(min-width:760px){.cont-g{grid-template-columns:1fr 230px;gap:3rem}.cont-mul{order:0;width:100%;max-width:230px}}
+.js .cont-mul.in{animation:flutua 6s 1.4s ease-in-out infinite}
+
+/* animações básicas */
+.btn{transition:background .25s,border-color .25s,transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(58,34,22,.25)}
+.btn:active{transform:translateY(0)}
+nav a{transition:color .2s}
+.logo-i{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.logo:hover .logo-i{transform:rotate(-14deg) scale(1.06)}
+header{transition:box-shadow .3s}
+header.rolou{box-shadow:0 8px 24px rgba(58,34,22,.14)}
+.tags span{transition:transform .25s,background .25s}
+.tags span:hover{transform:translateY(-2px)}
+@keyframes pop{from{opacity:0;transform:translateY(22px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv-l{transform:translateX(-30px)}
+.js #faixa .sol.rv{transform:translateY(18px) scale(.88)}
+.js .card.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),box-shadow .35s}
+.js .card.rv.in:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(58,34,22,.2)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" id="logo"></a>
+    <nav aria-label="Principal">
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#trajetoria">Minha trajetória</a></li>
+        <li><a href="#mentorias">Mentorias</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#lista">Lista de espera</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="hero" id="inicio"><div class="wrap" id="hero"></div></section>
+  <div class="faixa" id="faixa"></div>
+  <section class="sobre" id="sobre"><div class="wrap" id="sobre-c"></div></section>
+  <section class="traj" id="trajetoria"><div class="wrap" id="traj-c"></div></section>
+  <section id="mentorias"><div class="wrap" id="ment-c"></div></section>
+  <section class="como" id="como"><div class="wrap" id="como-c"></div></section>
+  <section id="depoimentos"><div class="wrap" id="dep-c"></div></section>
+
+  <section class="lista" id="lista">
+    <div class="wrap">
+      <h2 id="lista-t"></h2>
+      <p id="lista-i"></p>
+
+      <form name="lista-espera" id="form" method="POST">
+        <p class="hp" aria-hidden="true"><label>Não preencha <input name="campo-extra" tabindex="-1" autocomplete="off"></label></p>
+        <div class="g2">
+          <div><label for="nome">Nome completo</label><input id="nome" name="nome" required autocomplete="name"></div>
+          <div><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="g2">
+          <div><label for="whatsapp">WhatsApp (com DDD)</label><input id="whatsapp" name="whatsapp" type="tel" required autocomplete="tel"></div>
+          <div><label for="modalidade">Modalidade desejada</label>
+            <select id="modalidade" name="modalidade" required>
+              <option value="">Selecione</option>
+              <option>Conecta Saúde</option>
+              <option>Pharma Career</option>
+              <option>Ainda não sei</option>
+            </select></div>
+        </div>
+        <div class="g2">
+          <div><label for="formacao">Formação acadêmica</label><input id="formacao" name="formacao" required></div>
+          <div><label for="instituicao">Instituição de ensino (se aplicável)</label><input id="instituicao" name="instituicao"></div>
+        </div>
+        <div class="g2">
+          <div><label for="situacao">Situação profissional atual</label>
+            <select id="situacao" name="situacao" required>
+              <option value="">Selecione</option>
+              <option>Estudante</option><option>Empregado(a)</option><option>Desempregado(a)</option><option>Em transição de carreira</option><option>Outra</option>
+            </select></div>
+          <div><label for="area">Área de interesse</label><input id="area" name="area" placeholder="Ex.: pesquisa clínica" required></div>
+        </div>
+        <div><label for="dificuldade">Principal dificuldade profissional</label><textarea id="dificuldade" name="dificuldade" required></textarea></div>
+        <div><label for="objetivo">Objetivo de carreira</label><textarea id="objetivo" name="objetivo" required></textarea></div>
+        <div><label for="apresentacao">Breve apresentação pessoal</label><textarea id="apresentacao" name="apresentacao"></textarea></div>
+        <details id="aviso"><summary>Aviso de privacidade (LGPD)</summary><p id="priv" style="margin-top:.6rem"></p></details>
+        <label class="check"><input type="checkbox" id="consent" name="consentimento" value="sim"><span>Li o aviso de privacidade e autorizo o uso dos meus dados para contato sobre a mentoria.</span></label>
+        <button class="btn car" type="submit" id="enviar">Entrar na lista de espera</button>
+        <p id="msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="contato" id="contato"><div class="wrap" id="cont-c"></div></section>
+</main>
+
+<footer class="rod"><div class="wrap" id="rod"></div></footer>
+
+<script src="conteudo.js"></script>
+<script>
+(function(){
+const C = window.CONTEUDO, $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const foto = (src, alt, cls='') => `<div class="fw ${cls}"><div class="moldura"><span class="mono" aria-hidden="true">SA</span><img src="${esc(src)}" alt="${esc(alt)}" onerror="this.remove()"></div></div>`;
+$('faixa').innerHTML = `<img class="sol" src="logo/sol-faixa.svg" alt=""><p>${esc(C.faixa)}</p>`;
+
+$('logo').innerHTML = `<img class="logo-i" src="logo/capsula.svg" alt=""><span>${esc(C.marca.nome)}<small>${esc(C.marca.responsavel)} | ${esc(C.marca.assinatura)}</small></span>`;
+
+$('hero').innerHTML = `
+  <div><h1>${esc(C.inicio.titulo)}</h1><p class="sub">${esc(C.inicio.subtitulo)}</p>
+  <div class="row"><a class="btn" href="#mentorias">${esc(C.inicio.botao1)}</a><a class="btn sec" href="#trajetoria">${esc(C.inicio.botao2)}</a></div></div>
+  ${foto(C.fotos.inicio, 'Stephanie Attamah, farmacêutica', 'hero-f')}`;
+
+$('sobre-c').innerHTML = `
+  <div>${foto(C.fotos.sobre, 'Stephanie Attamah de beca, na formatura', 'sobre-f')}</div>
+  <div><h2>${esc(C.sobre.titulo)}</h2>
+  <ul class="dest">${C.sobre.destaques.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
+  ${C.sobre.texto.map(t=>`<p>${esc(t)}</p>`).join('')}
+  ${C.sobre.identidade ? `<p class="ident">${esc(C.sobre.identidade)}</p>` : ''}</div>`;
+
+const t = C.trajetoria;
+$('traj-c').innerHTML = `<h2>${esc(t.titulo)}</h2><p class="intro">${esc(t.intro)}</p>
+  <ol class="linha">${t.experiencias.map(e=>`
+    <li class="exp ${e.atual?'atual':''}">
+      <h3>${esc(e.empresa)}</h3>
+      <p class="meta">${[e.atual?'<b>Posição atual</b>':'', e.cargo&&esc(e.cargo), e.vinculo&&esc(e.vinculo)].filter(Boolean).join(' · ')}</p>
+      ${e.descricao?`<p>${esc(e.descricao)}</p>`:''}
+    </li>`).join('')}</ol>
+  <h3 class="ctit">${esc(t.competenciasTitulo)}</h3>
+  <div class="tags">${t.competencias.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+  <p class="nota" style="margin-top:2rem">${esc(t.aviso)}</p>`;
+
+const m = C.mentorias;
+$('ment-c').innerHTML = `<h2>${esc(m.titulo)}</h2><p>${esc(m.intro)}</p>
+  <div class="cards">${m.modalidades.map((x,i)=>`
+    <article class="card ${i?'destaque':''}">
+      <h3>${esc(x.nome)}</h3><p class="sub">${esc(x.subtitulo)}</p>
+      <div class="preco">${esc(x.preco)}</div><p class="det">${esc(x.detalhe)}</p>
+      <h4>Para quem</h4><ul>${x.publico.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+      <h4>O que trabalhamos</h4><ul>${x.temas.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+      ${x.nota?`<p style="font-size:.92rem;margin-top:.8rem">${esc(x.nota)}</p>`:''}
+      <div class="acoes row"><a class="btn" href="#lista" data-mod="${esc(x.nome)}">Entrar na lista</a></div>
+    </article>`).join('')}</div>
+  <h3>Os 3 encontros</h3><ol class="encontros">${m.encontros.map(e=>`<li>${esc(e)}</li>`).join('')}</ol>
+  <div class="avisos"><p><b>${esc(m.faseValores)}</b></p><p>${esc(m.aviso)}</p></div>`;
+
+const cf = C.comoFunciona;
+$('como-c').innerHTML = `<h2>${esc(cf.titulo)}</h2><ol class="passos">${cf.passos.map(p=>`<li>${esc(p)}</li>`).join('')}</ol><p class="limite">${esc(cf.destaque)}</p>`;
+
+const av = i => `<div class="av"><span aria-hidden="true">${esc((i.nome||'?').trim().charAt(0).toUpperCase())}</span>${i.foto?`<img src="${esc(i.foto)}" alt="Foto de ${esc(i.nome)}" onerror="this.remove()">`:''}</div>`;
+const d = C.depoimentos, ok = d.itens.filter(i => i.autorizado === true);
+if (d.mostrar) $('dep-c').innerHTML = `<h2>${esc(d.titulo)}</h2><p class="dep-intro">${esc(d.intro)}</p>` + (ok.length
+  ? `<div class="dep">${ok.map(i=>`<blockquote>${av(i)}<p>${esc(i.texto)}</p>${i.contribuicao?`<p class="contrib">${esc(i.contribuicao)}</p>`:''}<footer><b>${esc(i.nome)}</b>${i.area?'<br>'+esc(i.area):''}</footer></blockquote>`).join('')}</div>`
+  : `<div class="dep">${[0,1,2].map(()=>`<blockquote class="esp" aria-hidden="true"><img class="mul" src="logo/mulher.svg" alt=""><p>Espaço reservado para um relato real.</p><footer>Em breve</footer></blockquote>`).join('')}</div><p class="vazio">${esc(d.vazio)}</p>`);
+if (!d.mostrar) { $('depoimentos').remove(); const l = document.querySelector('#menu a[href="#depoimentos"]'); if (l) l.parentElement.remove(); }
+
+$('lista-t').textContent = C.lista.titulo; $('lista-i').textContent = C.lista.intro; $('priv').textContent = C.privacidade + ' Contato para solicitações: ' + C.contato.email + '.';
+
+const ct = C.contato;
+$('cont-c').innerHTML = `<div class="cont-g"><div class="cont-t"><h2>Conecte-se comigo</h2><p>Acompanhe meu trabalho nas redes. Para começar a mentoria, o caminho é a lista de espera.</p>
+  <div class="row"><a class="btn car" href="#lista">Entrar na lista de espera</a>
+  <a class="btn sec" target="_blank" rel="noopener" href="${esc(ct.linkedin)}">LinkedIn</a>
+  <a class="btn sec" target="_blank" rel="noopener" href="${esc(ct.instagram)}">Instagram</a></div></div><img class="cont-mul" src="logo/mulher.svg" alt=""></div>`;
+
+$('rod').innerHTML = `<div class="rod-marca"><img class="rod-i" src="logo/capsula-claro.svg" alt=""><div><strong>${esc(C.marca.nome)}</strong><span>${esc(C.marca.responsavel)} | ${esc(C.marca.assinatura)}</span></div></div>
+<div class="rod-leg"><p>© ${new Date().getFullYear()} ${esc(C.marca.nome)}. Projeto independente, sem parceria, representação ou endosso de empresas citadas.</p><p>Mentoria é orientação profissional e não garante contratação ou recolocação.</p></div>`;
+
+/* menu mobile */
+const b = $('burger'), menu = $('menu');
+b.onclick = () => { const o = menu.classList.toggle('open'); b.setAttribute('aria-expanded', o); };
+menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); b.setAttribute('aria-expanded', false); } });
+
+/* botão "Entrar na lista" pré-seleciona a modalidade */
+document.querySelectorAll('[data-mod]').forEach(a => a.addEventListener('click', () => { $('modalidade').value = a.dataset.mod; }));
+
+$('consent').addEventListener('change', e => e.target.closest('.check').classList.toggle('alerta', false));
+/* envio do formulário por e-mail (FormSubmit) */
+$('form').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const f = ev.target, msg = $('msg'), btn = $('enviar');
+  const chk = $('consent'), lab = chk.closest('.check');
+  if (!chk.checked) {
+    lab.classList.add('alerta'); $('aviso').open = true;
+    msg.className = 'erro'; msg.textContent = 'Atenção: você não pode entrar na lista de espera sem ler o aviso de privacidade e marcar a caixa de consentimento.';
+    msg.scrollIntoView({behavior:'smooth', block:'center'}); chk.focus(); return;
+  }
+  lab.classList.remove('alerta');
+  msg.className = ''; msg.textContent = ''; btn.disabled = true; btn.textContent = 'Enviando...';
+  try {
+    const dados = new FormData(f);
+    /* e-mail organizado em tabela, direto para a Stephanie (FormSubmit) */
+    const g = n => (dados.get(n) || '').toString().trim() || '(não informado)';
+    const rotulos = [['Nome completo','nome'],['E-mail','email'],['WhatsApp','whatsapp'],['Modalidade desejada','modalidade'],['Formação acadêmica','formacao'],['Instituição de ensino','instituicao'],['Situação profissional atual','situacao'],['Área de interesse','area'],['Principal dificuldade profissional','dificuldade'],['Objetivo de carreira','objetivo'],['Breve apresentação pessoal','apresentacao']];
+    const corpo = { _subject: `Lista de espera Elorya | ${g('modalidade')} | ${g('nome')}`, _template:'table', _captcha:'false', _replyto: g('email'), _honey: dados.get('campo-extra') || '' };
+    rotulos.forEach(([r,n]) => corpo[r] = g(n));
+    corpo['Consentimento LGPD'] = 'Sim, marcado em ' + new Date().toLocaleString('pt-BR');
+    const r = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(C.contato.email), { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(corpo) });
+    /* o FormSubmit pode responder 200 sem aceitar o envio: conferir o campo success */
+    const res = await r.json();
+    if (!r.ok || String(res.success) !== 'true') throw new Error(res.message || r.status);
+    f.reset(); msg.className = 'ok'; msg.textContent = C.lista.sucesso;
+  } catch (e) {
+    msg.className = 'erro';
+    msg.innerHTML = `Não foi possível enviar agora. Tente de novo ou fale comigo pelo <a href="${esc(C.contato.instagram)}" target="_blank" rel="noopener">Instagram</a>.`;
+  } finally { btn.disabled = false; btn.textContent = 'Entrar na lista de espera'; }
+});
+
+/* animações: entrada suave ao rolar */
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduz && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const tag = (sel, base=0, step=0, cls='') => document.querySelectorAll(sel).forEach((el,i) => { el.classList.add('rv'); if (cls) el.classList.add(cls); el.style.setProperty('--d', (base+i*step).toFixed(2)+'s'); });
+  tag('#hero h1',.05); tag('#hero .sub',.2); tag('#hero .row',.35); tag('#hero .fw',.25);
+  tag('#faixa .sol'); tag('#faixa p',.15);
+  tag('section h2'); tag('section h2 + p',.1);
+  tag('.sobre-f',0,0,'rv-l'); tag('.dest li',.1,.07); tag('#sobre-c .ident',.2); tag('#sobre-c p',.15,.08);
+  tag('.exp',.1,.1); tag('.ctit'); tag('.tags span',.05,.06); tag('.nota');
+  tag('.card',.1,.15); tag('.encontros li',.05,.1); tag('.avisos'); tag('.passos li',.05,.09); tag('.limite');
+  tag('#lista form'); tag('.cont-t > *',0,.1); tag('.cont-mul',.25);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const el = e.target; el.classList.add('in'); io.unobserve(el); setTimeout(() => el.style.setProperty('--d','0s'), 2200); } }), { threshold:.12, rootMargin:'0px 0px -5% 0px' });
+  document.querySelectorAll('.rv, .sobre-f').forEach(el => io.observe(el));
+}
+const topo = document.querySelector('header');
+const marca = () => topo.classList.toggle('rolou', scrollY > 8);
+addEventListener('scroll', marca, { passive:true }); marca();
+})();
+</script>
+</body>
+</html>
