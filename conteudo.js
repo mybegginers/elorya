@@ -16,8 +16,8 @@ window.CONTEUDO = {
 
   /* ---- FOTOS (coloque os arquivos na pasta /fotos com estes nomes) ---- */
   fotos: {
-    inicio: "fotos/inicio.jpg",           // braços cruzados
-    sobre: "fotos/sobre.jpeg"            // foto da seção Sobre mim (alternativa: fotos/jaleco.jpg)
+    inicio: "inicio.jpg",           // braços cruzados
+    sobre: "sobre.jpeg"            // foto da seção Sobre mim (alternativa: jaleco.jpg)
   },
 
   faixa: "Representatividade, competência e oportunidades caminham juntas.",
@@ -117,7 +117,7 @@ window.CONTEUDO = {
     itens: [
       // {
       //   autorizado: false,
-      //   foto: "fotos/depoimentos/nome.jpg",   (opcional; use a foto só com autorização)
+      //   foto: "nome.jpg",   (opcional; use a foto só com autorização)
       //   nome: "Nome autorizado (ou só o primeiro nome)",
       //   area: "Ex.: Farmacêutica, pesquisa clínica",
       //   texto: "O que a pessoa disse, nas palavras dela.",

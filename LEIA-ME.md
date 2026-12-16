@@ -38,3 +38,6 @@ Não há cópia dos envios no painel da hospedagem: guarde os e-mails recebidos.
 - `favicon.svg`: ícone da aba do navegador.
 - `sol.svg` e `sol-faixa.svg`: sol nascente (faixa caramelo). `mulher.svg`: ilustração da seção "Conecte-se comigo".
 Para trocar, substitua o arquivo mantendo o mesmo nome.
+
+## Observação sobre arquivos (versão sem pastas)
+Nesta versão todas as imagens ficam na raiz do repositório, junto de `index.html` (sem as pastas `fotos` e `logo`). Para trocar uma foto, envie o novo arquivo com o mesmo nome: `inicio.jpg`, `jaleco.jpg` e `sobre.jpeg`. Os símbolos são `capsula.svg`, `capsula-claro.svg`, `favicon.svg`, `sol.svg`, `sol-faixa.svg` e `mulher.svg`.
