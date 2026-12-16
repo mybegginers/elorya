@@ -5,7 +5,7 @@
    ===================================================================== */
 window.CONTEUDO = {
 
-  marca: { nome: "Elorya", responsavel: "Stephanie Attamah", assinatura: "Mentoria e carreira" },
+  marca: { nome: "Elorya", responsavel: "Stephanie Attamah", assinatura: "Mentoria e carreira", credito: "Desenvolvido por Davis Attamah" },
 
   /* ---- CONTATO (troque pelos seus dados oficiais) ---- */
   contato: {

@@ -255,6 +255,7 @@ header.rolou{box-shadow:0 8px 24px rgba(58,34,22,.14)}
 .js .card.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),box-shadow .35s}
 .js .card.rv.in:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(58,34,22,.2)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+footer.rod .rod-cred{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid rgba(228,207,178,.18);font-size:.75rem;letter-spacing:.08em;color:var(--areia);opacity:.55;text-align:center}
 </style>
 </head>
 <body>
@@ -403,7 +404,7 @@ $('cont-c').innerHTML = `<div class="cont-g"><div class="cont-t"><h2>Conecte-se 
   <a class="btn sec" target="_blank" rel="noopener" href="${esc(ct.instagram)}">Instagram</a></div></div><img class="cont-mul" src="mulher.svg" alt=""></div>`;
 
 $('rod').innerHTML = `<div class="rod-marca"><img class="rod-i" src="capsula-claro.svg" alt=""><div><strong>${esc(C.marca.nome)}</strong><span>${esc(C.marca.responsavel)} | ${esc(C.marca.assinatura)}</span></div></div>
-<div class="rod-leg"><p>© ${new Date().getFullYear()} ${esc(C.marca.nome)}. Projeto independente, sem parceria, representação ou endosso de empresas citadas.</p><p>Mentoria é orientação profissional e não garante contratação ou recolocação.</p></div>`;
+<div class="rod-leg"><p>© ${new Date().getFullYear()} ${esc(C.marca.nome)}. Projeto independente, sem parceria, representação ou endosso de empresas citadas.</p><p>Mentoria é orientação profissional e não garante contratação ou recolocação.</p></div>${C.marca.credito ? `<p class="rod-cred">${esc(C.marca.credito)}</p>` : ''}`;
 
 /* menu mobile */
 const b = $('burger'), menu = $('menu');
